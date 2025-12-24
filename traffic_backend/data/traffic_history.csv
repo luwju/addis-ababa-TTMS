@@ -1,0 +1,56 @@
+location,event_name,hour,vehicle_count,congestion_level,year
+Meskel Square,Normal Day,7,150,5,2024
+Meskel Square,Normal Day,8,180,5,2024
+Meskel Square,Normal Day,9,120,4,2024
+Meskel Square,Normal Day,14,140,4,2024
+Meskel Square,Normal Day,15,160,5,2024
+Bole,Normal Day,7,100,4,2024
+Bole,Normal Day,8,130,4,2024
+Bole,Normal Day,9,90,3,2024
+Bole,Normal Day,14,120,4,2024
+Bole,Normal Day,15,150,5,2024
+Piassa,Normal Day,7,110,4,2024
+Piassa,Normal Day,8,140,5,2024
+Piassa,Normal Day,9,100,3,2024
+Piassa,Normal Day,14,130,4,2024
+Piassa,Normal Day,15,140,5,2024
+Kazanchis,Normal Day,7,90,3,2024
+Kazanchis,Normal Day,8,120,4,2024
+Kazanchis,Normal Day,9,80,3,2024
+Kazanchis,Normal Day,14,100,3,2024
+Kazanchis,Normal Day,15,130,4,2024
+Megenagna,Normal Day,7,120,4,2024
+Megenagna,Normal Day,8,140,5,2024
+Megenagna,Normal Day,9,100,3,2024
+Megenagna,Normal Day,14,130,4,2024
+Megenagna,Normal Day,15,150,5,2024
+Cazanchis,Normal Day,7,90,3,2024
+Cazanchis,Normal Day,8,120,4,2024
+Cazanchis,Normal Day,9,80,3,2024
+Cazanchis,Normal Day,14,100,3,2024
+Cazanchis,Normal Day,15,130,4,2024
+Arat Kilo,Normal Day,7,130,4,2024
+Arat Kilo,Normal Day,8,150,5,2024
+Arat Kilo,Normal Day,9,110,4,2024
+Arat Kilo,Normal Day,14,140,4,2024
+Arat Kilo,Normal Day,15,160,5,2024
+Gofa Sefer,Normal Day,7,100,3,2024
+Gofa Sefer,Normal Day,8,130,4,2024
+Gofa Sefer,Normal Day,9,90,3,2024
+Gofa Sefer,Normal Day,14,120,4,2024
+Gofa Sefer,Normal Day,15,140,5,2024
+Coffe Market,Normal Day,7,80,3,2024
+Coffe Market,Normal Day,8,100,3,2024
+Coffe Market,Normal Day,9,70,2,2024
+Coffe Market,Normal Day,14,90,3,2024
+Coffe Market,Normal Day,15,110,4,2024
+Sidist Kilo,Normal Day,7,120,4,2024
+Sidist Kilo,Normal Day,8,140,5,2024
+Sidist Kilo,Normal Day,9,110,3,2024
+Sidist Kilo,Normal Day,14,130,4,2024
+Sidist Kilo,Normal Day,15,150,5,2024
+Mexico,Normal Day,7,90,3,2024
+Mexico,Normal Day,8,120,4,2024
+Mexico,Normal Day,9,80,3,2024
+Mexico,Normal Day,14,100,3,2024
+Mexico,Normal Day,15,130,4,2024
