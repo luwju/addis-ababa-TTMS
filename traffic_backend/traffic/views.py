@@ -7,6 +7,11 @@ from .models import Location, TrafficIncident, TrafficHistory, TrafficEvent
 from .serializers import LocationSerializer, TrafficHistorySerializer, TrafficIncidentSerializer, TrafficEventSerializer
 
 from django.db.models import Max, F
+from django.http import HttpResponse
+
+def home(request):
+    return HttpResponse("Welcome to Traffic Transport Management System!")
+
 class MostCrowdedStudentHoursAPIView(APIView):
     """
     Returns the hours with the highest congestion for a given location
